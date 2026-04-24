@@ -295,7 +295,7 @@
                 "method": "vimeo"
             },
             "headers": {
-                "Authorization": "jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzU1Nzk3NjAsInVzZXJfaWQiOm51bGwsImFwcF9pZCI6NTg0NzksInNjb3BlcyI6InB1YmxpYyIsInRlYW1fdXNlcl9pZCI6bnVsbCwianRpIjoiYWQwNWIzMWUtMGU4NC00NDUzLThjZGEtZWFjNDkxNzYwOTVhIn0.Q7VI5NgbZ5rGsmgDQMxa8cKIxWiFwNYa3BLgIBIuj54"
+                "Authorization": "jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NzY5OTQwMjAsInVzZXJfaWQiOm51bGwsImFwcF9pZCI6NTg0NzksInNjb3BlcyI6InB1YmxpYyIsInRlYW1fdXNlcl9pZCI6bnVsbCwianRpIjoiOTYwMDQ1MzEtOTA3Zi00OGE0LWJlMzItNmNlNjNlYTc0ODE1In0.IqwfBO9FiZ6xbv13oayxB4YmEGNTyLo1de6tIfl-dhc"
             },
             "urlProbe": "https://api.vimeo.com/users/{username}?fields=name%2Cgender%2Cbio%2Curi%2Clink%2Cbackground_video%2Clocation_details%2Cpictures%2Cverified%2Cmetadata.public_videos.total%2Cavailable_for_hire%2Ccan_work_remotely%2Cmetadata.connections.videos.total%2Cmetadata.connections.albums.total%2Cmetadata.connections.followers.total%2Cmetadata.connections.following.total%2Cmetadata.public_videos.total%2Cmetadata.connections.vimeo_experts.is_enrolled%2Ctotal_collection_count%2Ccreated_time%2Cprofile_preferences%2Cmembership%2Cclients%2Cskills%2Cproject_types%2Crates%2Ccategories%2Cis_expert%2Cprofile_discovery%2Cwebsites%2Ccontact_emails&fetch_user_profile=1",
             "checkType": "status_code",
@@ -1336,7 +1336,9 @@
                 "education",
                 "research"
             ],
-            "similarSearch": true
+            "similarSearch": true,
+            "disabled": true,
+            "disabledReason": "false_positive: search URL always returns results for any input, not a profile check"
         },
         "GoodReads": {
             "tags": [
@@ -3963,7 +3965,9 @@
             "urlMain": "http://wikimapia.org",
             "url": "http://wikimapia.org/user/{username}",
             "usernameClaimed": "blue",
-            "usernameUnclaimed": "noonewouldeverusethis77777"
+            "usernameUnclaimed": "noonewouldeverusethis77777",
+            "disabled": true,
+            "disabledReason": "false_positive: returns claimed on every username regardless of existence"
         },
         "WikimapiaSearch": {
             "tags": [
@@ -3979,7 +3983,9 @@
             "url": "http://wikimapia.org/user/tools/users_rating/?username={username}",
             "caseSentitive": true,
             "usernameClaimed": "blue",
-            "usernameUnclaimed": "noonewouldeverusethis77777"
+            "usernameUnclaimed": "noonewouldeverusethis77777",
+            "disabled": true,
+            "disabledReason": "false_positive: returns claimed on every username regardless of existence"
         },
         "VC.ru": {
             "similarSearch": true,
@@ -6204,7 +6210,9 @@
             ],
             "absenceStrs": [
                 "<title>Chaturbate"
-            ]
+            ],
+            "disabled": true,
+            "disabledReason": "false_positive: returns claimed on every username regardless of existence"
         },
         "Techdirt": {
             "disabled": true,
@@ -9110,7 +9118,9 @@
             "urlMain": "https://kinja.com",
             "url": "https://kinja.com/{username}",
             "usernameClaimed": "adam",
-            "usernameUnclaimed": "noonewouldeverusethis7"
+            "usernameUnclaimed": "noonewouldeverusethis7",
+            "disabled": true,
+            "disabledReason": "false_positive: returns claimed on every username regardless of existence"
         },
         "Picsart": {
             "tags": [
@@ -10969,7 +10979,9 @@
             "urlMain": "https://www.vivino.com/",
             "url": "https://www.vivino.com/users/{username}",
             "usernameClaimed": "adam",
-            "usernameUnclaimed": "noonewouldeverusethis7"
+            "usernameUnclaimed": "noonewouldeverusethis7",
+            "disabled": true,
+            "disabledReason": "false_positive: returns claimed on every username regardless of existence"
         },
         "Flyertalk": {
             "tags": [
@@ -12056,7 +12068,9 @@
             "urlMain": "http://lurkmore.to",
             "url": "http://lurkmore.to/%D0%A3%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%B8%D0%BA:{username}",
             "usernameClaimed": "Finstergeist",
-            "usernameUnclaimed": "noonewouldeverusethis7"
+            "usernameUnclaimed": "noonewouldeverusethis7",
+            "disabled": true,
+            "disabledReason": "false_positive: returns claimed on every username regardless of existence"
         },
         "NotebookReview": {
             "tags": [
